@@ -1,0 +1,157 @@
+{
+    "nombre": "Biblioteca Central",
+    "usuarios": [
+        {
+            "nombre": "Dr. Ana Gómez",
+            "cedula": "87654321",
+            "departamento": "Literatura",
+            "limite_libros": null,
+            "libros_prestados": [
+                "Mujercitas"
+            ]
+        },
+        {
+            "nombre": "Juan Pérez",
+            "cedula": "12345678",
+            "carrera": "Ingeniería",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "María López",
+            "cedula": "87654321",
+            "carrera": "Medicina",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Carlos Gómez",
+            "cedula": "11223344",
+            "carrera": "Derecho",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Ana Torres",
+            "cedula": "44332211",
+            "carrera": "Arquitectura",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Luis Fernández",
+            "cedula": "55667788",
+            "carrera": "Psicología",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Sofía Martínez",
+            "cedula": "99887766",
+            "carrera": "Biología",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Diego Ramírez",
+            "cedula": "66778899",
+            "carrera": "Economía",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Laura Sánchez",
+            "cedula": "33445566",
+            "carrera": "Filosofía",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Miguel Díaz",
+            "cedula": "77889900",
+            "carrera": "Sociología",
+            "limite_libros": 3,
+            "libros_prestados": []
+        },
+        {
+            "nombre": "Valentina Ruiz",
+            "cedula": "22334455",
+            "carrera": "Comunicación",
+            "limite_libros": 3,
+            "libros_prestados": []
+        }
+    ],
+    "libros": [
+        {
+            "titulo": "Cien Años de Soledad",
+            "autor": "Gabriel García Márquez",
+            "ISBN": "978-0-679-40174-1",
+            "disponibilidad": true,
+            "_Libro__prestamos": 0
+        },
+        {
+            "titulo": "Mujercitas",
+            "autor": "Louisa May Alcott",
+            "ISBN": "978-0-14-240876-6",
+            "disponibilidad": false,
+            "_Libro__prestamos": 3
+        },
+        {
+            "titulo": "El Gran Gatsby",
+            "autor": "F. Scott Fitzgerald",
+            "ISBN": "978-0-7432-7356-5",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        },
+        {
+            "titulo": "Orgullo y Prejuicio",
+            "autor": "Jane Austen",
+            "ISBN": "978-0-14-143951-8",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        },
+        {
+            "titulo": "Frankenstein",
+            "autor": "Mary Shelley",
+            "ISBN": "978-0-14-143947-1",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        },
+        {
+            "titulo": "Don Quijote de la Mancha",
+            "autor": "Miguel de Cervantes",
+            "ISBN": "978-0-14-243723-0",
+            "disponibilidad": true,
+            "_Libro__prestamos": 0
+        },
+        {
+            "titulo": "La Metamorfosis",
+            "autor": "Franz Kafka",
+            "ISBN": "978-0-14-243733-9",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        },
+        {
+            "titulo": "El Principito",
+            "autor": "Antoine de Saint-Exupéry",
+            "ISBN": "978-0-14-310502-9",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        },
+        {
+            "titulo": "Moby Dick",
+            "autor": "Herman Melville",
+            "ISBN": "978-0-14-143955-5",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        },
+        {
+            "titulo": "Hamlet",
+            "autor": "William Shakespeare",
+            "ISBN": "978-0-14-101586-6",
+            "disponibilidad": true,
+            "_Libro__prestamos": 1
+        }
+    ],
+    "fecha_guardado": "2026-06-01T17:27:40.754968"
+}
